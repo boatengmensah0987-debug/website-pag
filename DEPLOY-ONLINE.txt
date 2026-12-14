@@ -1,0 +1,16 @@
+GENTLE BUILDING — PRIVATE ONLINE POS DEPLOYMENT
+
+The project is configured for a Render Node web service with a persistent data disk. The server stores users, sales, stock, returns, and login records in that disk. Never remove or replace the disk after the shop starts using it without first making a backup.
+
+1. Keep the GitHub repository PRIVATE because it contains the shop's code and login setup. Create a repository and upload the entire gentle-building-pos folder, including server.js, package.json, render.yaml, public/index.html, and README.txt.
+2. Create a Render account and connect GitHub.
+3. In Render, choose New → Blueprint, select the private repository, and apply the blueprint. Review the price shown before creating the service; this setup uses a paid web service and persistent disk so sales data survives restarts.
+4. Render will ask for OWNER_PASSWORD because it is marked secret. Enter the shop owner's chosen password there. Do not put it in GitHub or share it with employees.
+5. Wait for deployment to finish. Render will show the public HTTPS address. Open it and sign in as gentle using the password entered in Render.
+6. In Settings, change the owner username/password if desired. Create individual employee accounts there. Do not enable public signup.
+7. Keep the repository private and turn on multi-factor authentication for GitHub and Render accounts.
+
+LOCAL LAPTOP USE
+Double-click START-GENTLE-BUILDING.bat and open http://127.0.0.1:3002. Local and online installations use separate data files; sales recorded on one will not appear in the other.
+
+MoMo is recorded as a payment choice; this app does not initiate a mobile-money transfer. Product prices/costs are starter estimates. Confirm them before recording real transactions.
